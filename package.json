@@ -1,0 +1,36 @@
+{
+  "name": "nercel-forge",
+  "displayName": "Nercel Forge",
+  "description": "Usine agentique de Transformers : entraîner, générer, benchmarker des modèles Nercel Forge depuis VS Code (CLI forge.py + presets partagés).",
+  "version": "1.0.0",
+  "publisher": "nercel",
+  "license": "MIT",
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Other", "Machine Learning"],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "forge.train", "title": "Forge: Entraîner le modèle", "category": "Nercel Forge" },
+      { "command": "forge.generate", "title": "Forge: Générer du texte", "category": "Nercel Forge" },
+      { "command": "forge.benchmark", "title": "Forge: Benchmark (vs baselines)", "category": "Nercel Forge" },
+      { "command": "forge.factory", "title": "Forge: Lancer l'usine agentique", "category": "Nercel Forge" },
+      { "command": "forge.exportPreset", "title": "Forge: Exporter le preset courant", "category": "Nercel Forge" },
+      { "command": "forge.newPreset", "title": "Forge: Nouveau preset (308 options)", "category": "Nercel Forge" },
+      { "command": "forge.options", "title": "Forge: Lister les options du moteur", "category": "Nercel Forge" },
+      { "command": "forge.openDesktop", "title": "Forge: Ouvrir l'app desktop", "category": "Nercel Forge" }
+    ],
+    "snippets": [
+      { "language": "python", "path": "./snippets/python.json" },
+      { "language": "json", "path": "./snippets/json.json" }
+    ],
+    "configuration": {
+      "title": "Nercel Forge",
+      "properties": {
+        "forge.pythonPath": { "type": "string", "default": "python3", "description": "Interpréteur Python" },
+        "forge.forgeDir": { "type": "string", "default": "~/nercel-forge-1.0", "description": "Dossier de Nercel Forge (contient forge.py)" },
+        "forge.preset": { "type": "string", "default": "demo-mini", "description": "Preset par défaut" }
+      }
+    }
+  }
+}

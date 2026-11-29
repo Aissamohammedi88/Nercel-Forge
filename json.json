@@ -1,0 +1,3 @@
+{
+  "nforge-preset": { "prefix": "nforge", "body": ["{", "  \"model.d_model\": 64,", "  \"model.n_layers\": 2,", "  \"model.n_heads\": 4,", "  \"model.n_kv_heads\": 2,", "  \"model.pos_type\": \"rope\",", "  \"model.norm_type\": \"rms\",", "  \"train.steps\": 400,", "  \"train.lr\": 0.004", "}"], "description": "Preset JSON Nercel Forge" }
+}
